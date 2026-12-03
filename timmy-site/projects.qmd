@@ -1,0 +1,40 @@
+---
+title: "Projects"
+---
+
+## US Strikes in Yemen Analysis
+*Fall 2026, Stats 140XP*
+
+Exploratory data analysis of a dataset of US strikes in Yemen from 2002 to the present, written up as a research poster built in Quarto with Typst.
+
+[View the poster (PDF)](poster_final_draft.pdf){target="_blank"}
+
+**Tools:** R, Quarto, Typst
+
+## Value Aligned AI Through Gameplay
+*September 2024 to August 2025*
+
+Built an AI player for Cockroach Poker that acts on one of six human values, such as kindness or loyalty, by reading the game as it is played. I modeled its behavior in Python and TensorFlow with logistic regression and Naive Bayes, and it picked moves matching a given value 90% of the time.
+
+**Tools:** Python, TensorFlow
+
+## Credit Card Fraud Detection
+*July 2024 to August 2024*
+
+Explored a Kaggle transaction dataset with Pandas and NumPy to see how patterns differ by transaction type. The data had far more legitimate transactions than fraudulent ones, so I undersampled to balance it, then trained a logistic regression classifier in Scikit-Learn that reached 93% accuracy.
+
+**Tools:** Python, Pandas, NumPy, Scikit-Learn
+
+## NYC Vehicle Collision Data Analysis
+*November 2023 to December 2023*
+
+Analyzed a dataset of 2 million collisions and 30 variables with hypothesis tests and confidence intervals to find risk factors. Cleaning in R included standardizing variable names, fixing the time format, and merging time variables. One finding was a 50% increase in crash frequency from mid-morning to rush hour. Plots were made with ggplot2.
+
+**Tools:** R, RStudio, ggplot2
+
+## T-Shirt Cannon
+*August 2021 to December 2022*
+
+Designed, built, and donated a compressed-air T-shirt cannon to my local high school. A Raspberry Pi runs it, and I wrote the Java code that connects a PlayStation controller to the motors. It launches shirts 50 feet. I ran it at 5 school events and rallies with no downtime, and trained 10+ new robotics team members to operate and maintain it, with written procedures so they could manage it without me.
+
+**Tools:** Java, Raspberry Pi
